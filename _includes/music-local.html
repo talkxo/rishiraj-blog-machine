@@ -1,0 +1,8 @@
+<div class="c-stack-list">
+{%- for l in page.local -%}
+<div class="c-stack-row">
+<div class="c-stack-row__content"><span class="c-stack-row__use">{{ l.from }}</span><span class="c-stack-row__app">{{ l.what }}</span></div>
+<span class="c-stack-row__model">{{ l.when }}</span>
+</div>
+{%- endfor -%}
+</div>

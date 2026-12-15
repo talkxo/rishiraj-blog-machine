@@ -1,0 +1,16 @@
+{%- comment -%} Rock vs Indian share per year, from 2016 (2015 has too few songs). {%- endcomment -%}
+{%- assign data = site.data.music_years -%}
+{%- assign first = data.years[1] -%}{%- assign last = data.years | last -%}
+<figure class="c-cross">
+<div class="c-cross__plot" role="img" aria-label="Line chart. Rock falls from {{ first.rock }}% of my list in 2016 to {{ last.rock }}% in 2026. Indian music rises from {{ first.indian }}% to {{ last.indian }}%. They are level in 2022.">
+<svg viewBox="0 0 100 80" width="100%" height="220" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="c-cross__line c-cross__line--rock" fill="none" stroke="#374151" stroke-width="2" vector-effect="non-scaling-stroke" d="{{ data.chart.rock }}"/><path class="c-cross__line c-cross__line--indian" fill="none" stroke="#00A36C" stroke-width="2" vector-effect="non-scaling-stroke" d="{{ data.chart.indian }}"/></svg>
+<span class="c-cross__label c-cross__label--start" style="--y:{{ first.rock }}">{{ first.rock }}%</span>
+<span class="c-cross__label c-cross__label--start" style="--y:{{ first.indian }}">{{ first.indian }}%</span>
+<span class="c-cross__label c-cross__label--end" style="--y:{{ last.rock }}"><strong>Rock</strong> {{ last.rock }}%</span>
+<span class="c-cross__label c-cross__label--end" style="--y:{{ last.indian }}"><strong>Indian</strong> {{ last.indian }}%</span>
+{%- for y in data.years offset: 1 -%}
+<div class="c-cross__col" style="--i:{{ forloop.index0 }}"><i class="c-cross__dot" style="--y:{{ y.rock }}"></i><i class="c-cross__dot c-cross__dot--indian" style="--y:{{ y.indian }}"></i><span class="c-cross__tip"><strong>{{ y.year }}</strong> Rock {{ y.rock }}%, Indian {{ y.indian }}%</span><span class="c-cross__tick">{{ y.year | modulo: 100 }}</span></div>
+{%- endfor -%}
+</div>
+<figcaption>Share of my yearly list, 2016 to 2026.</figcaption>
+</figure>

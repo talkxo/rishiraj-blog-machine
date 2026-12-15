@@ -111,8 +111,9 @@
                 content: "\25BA";
                 left: -20px;
                 position: absolute;
-                font-size: 10px;
-                line-height: inherit;
+                /* 3.2 x 0.5556em = the text's own 1.7778em line, so the arrow centers on it */
+                font-size: 0.5556em;
+                line-height: 3.2;
             }
         }
     }

@@ -1,0 +1,11 @@
+<details class="c-music-table">
+<summary>The same thing as a table</summary>
+<table>
+<thead><tr><th scope="col">Year</th><th scope="col">Entries</th><th scope="col">Rock</th><th scope="col">Indian</th><th scope="col">Top artist</th></tr></thead>
+<tbody>
+{%- for y in site.data.music_years.years -%}
+<tr><th scope="row">{{ y.year }}</th><td>{{ y.entries }}</td><td>{{ y.rock }}%</td><td>{{ y.indian }}%</td><td>{{ y.top | join: ", " }} ({{ y.top_count }})</td></tr>
+{%- endfor -%}
+</tbody>
+</table>
+</details>

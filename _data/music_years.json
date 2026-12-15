@@ -1,0 +1,814 @@
+{
+ "albums": [
+  {
+   "year": 2015
+  },
+  {
+   "year": 2016,
+   "name": "A/B",
+   "artist": "KALEO",
+   "songs": 6,
+   "kind": "rock"
+  },
+  {
+   "year": 2017,
+   "name": "Battle Studies",
+   "artist": "John Mayer",
+   "songs": 4,
+   "kind": "rock"
+  },
+  {
+   "year": 2018,
+   "name": "To the Bone",
+   "artist": "Steven Wilson",
+   "songs": 3,
+   "kind": "rock"
+  },
+  {
+   "year": 2019,
+   "name": "Brothers",
+   "artist": "The Black Keys",
+   "songs": 7,
+   "kind": "rock"
+  },
+  {
+   "year": 2020,
+   "name": "Gigaton",
+   "artist": "Pearl Jam",
+   "songs": 10,
+   "kind": "rock"
+  },
+  {
+   "year": 2021,
+   "name": "Sob Rock",
+   "artist": "John Mayer",
+   "songs": 9,
+   "kind": "other"
+  },
+  {
+   "year": 2022,
+   "name": "Kishore Kumar Masti Ki Chakri",
+   "artist": "Kishore Kumar",
+   "songs": 12,
+   "kind": "indian"
+  },
+  {
+   "year": 2023,
+   "name": "GoGo Penguin",
+   "artist": "GoGo Penguin",
+   "songs": 3,
+   "kind": "other"
+  },
+  {
+   "year": 2024,
+   "name": "Beta",
+   "artist": "Peter Cat Recording Co.",
+   "songs": 9,
+   "kind": "indian"
+  },
+  {
+   "year": 2025,
+   "name": "Woh Lamhe",
+   "artist": "Pritam",
+   "songs": 3,
+   "kind": "indian"
+  },
+  {
+   "year": 2026,
+   "name": "Dhurandhar",
+   "artist": "Shashwat Sachdev",
+   "songs": 8,
+   "kind": "indian"
+  }
+ ],
+ "comebacks": [
+  {
+   "song": "Faint",
+   "artist": "Linkin Park",
+   "kind": "rock",
+   "gap": 9,
+   "on": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "years": [
+    2016,
+    2025
+   ],
+   "left": 1,
+   "back": 10
+  },
+  {
+   "song": "Give It Away",
+   "artist": "Red Hot Chili Peppers",
+   "kind": "rock",
+   "gap": 9,
+   "on": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "years": [
+    2016,
+    2025
+   ],
+   "left": 1,
+   "back": 10
+  },
+  {
+   "song": "Alive",
+   "artist": "Pearl Jam",
+   "kind": "rock",
+   "gap": 8,
+   "on": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "years": [
+    2015,
+    2023
+   ],
+   "left": 0,
+   "back": 8
+  },
+  {
+   "song": "Killing In the Name",
+   "artist": "Rage Against the Machine",
+   "kind": "rock",
+   "gap": 8,
+   "on": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "years": [
+    2017,
+    2025
+   ],
+   "left": 2,
+   "back": 10
+  },
+  {
+   "song": "Snow (Hey Oh)",
+   "artist": "Red Hot Chili Peppers",
+   "kind": "rock",
+   "gap": 7,
+   "on": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "years": [
+    2016,
+    2017,
+    2024,
+    2025
+   ],
+   "left": 2,
+   "back": 9
+  },
+  {
+   "song": "Phir Se Ud Chala",
+   "artist": "Mohit Chauhan",
+   "kind": "indian",
+   "gap": 7,
+   "on": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "years": [
+    2016,
+    2023,
+    2026
+   ],
+   "left": 1,
+   "back": 8
+  },
+  {
+   "song": "Rabba",
+   "artist": "Amit Trivedi",
+   "kind": "indian",
+   "gap": 7,
+   "on": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "years": [
+    2017,
+    2024
+   ],
+   "left": 2,
+   "back": 9
+  },
+  {
+   "song": "Ae Dil Kisi Ki Yaad Mein",
+   "artist": "Sara Haider",
+   "kind": "indian",
+   "gap": 7,
+   "on": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "years": [
+    2017,
+    2018,
+    2025,
+    2026
+   ],
+   "left": 3,
+   "back": 10
+  }
+ ],
+ "max": 162,
+ "dots": [
+  0.0,
+  6.4,
+  9.1,
+  11.1,
+  12.8,
+  14.3,
+  15.7,
+  17.0,
+  18.1,
+  19.2,
+  20.3,
+  21.3,
+  22.2,
+  23.1,
+  24.0
+ ],
+ "chart": {
+  "rock": "M0.0,6L10.0,18L20.0,41L30.0,19L40.0,37L50.0,47L60.0,46L70.0,59L80.0,60L90.0,50L100.0,54",
+  "indian": "M0.0,76L10.0,73L20.0,59L30.0,55L40.0,52L50.0,64L60.0,47L70.0,31L80.0,32L90.0,37L100.0,25"
+ },
+ "years": [
+  {
+   "year": 2015,
+   "entries": 13,
+   "source": "Apple Music",
+   "top": [
+    "Pink Floyd"
+   ],
+   "top_count": 3,
+   "also": [
+    {
+     "name": "Porcupine Tree",
+     "count": 2
+    }
+   ],
+   "indian": 0,
+   "rock": 92,
+   "other_path": "M7,10h.6v20h-.6z",
+   "rock_path": "M0,10h.6v20h-.6zM1,10h.6v20h-.6zM2,10h.6v20h-.6zM5,10h.6v20h-.6zM6,10h.6v20h-.6zM8,10h.6v20h-.6zM10,10h.6v20h-.6zM11,10h.6v20h-.6zM12,10h.6v20h-.6zM3,0h.6v40h-.6zM4,0h.6v40h-.6zM9,0h.6v40h-.6z",
+   "indian_path": ""
+  },
+  {
+   "year": 2016,
+   "entries": 99,
+   "source": "Apple Music",
+   "top": [
+    "Pink Floyd"
+   ],
+   "top_count": 14,
+   "also": [
+    {
+     "name": "KALEO",
+     "count": 6
+    },
+    {
+     "name": "Red Hot Chili Peppers",
+     "count": 5
+    },
+    {
+     "name": "Coldplay",
+     "count": 4
+    }
+   ],
+   "indian": 4,
+   "rock": 74,
+   "other_path": "M4,10h.6v20h-.6zM5,10h.6v20h-.6zM10,10h.6v20h-.6zM19,10h.6v20h-.6zM22,10h.6v20h-.6zM28,10h.6v20h-.6zM29,10h.6v20h-.6zM36,10h.6v20h-.6zM37,10h.6v20h-.6zM38,10h.6v20h-.6zM42,10h.6v20h-.6zM53,10h.6v20h-.6zM55,10h.6v20h-.6zM56,10h.6v20h-.6zM61,10h.6v20h-.6zM69,10h.6v20h-.6zM70,10h.6v20h-.6zM71,10h.6v20h-.6zM73,10h.6v20h-.6zM78,10h.6v20h-.6zM88,10h.6v20h-.6zM91,10h.6v20h-.6z",
+   "rock_path": "M0,10h.6v20h-.6zM2,10h.6v20h-.6zM3,10h.6v20h-.6zM7,10h.6v20h-.6zM8,10h.6v20h-.6zM9,10h.6v20h-.6zM11,10h.6v20h-.6zM12,10h.6v20h-.6zM14,10h.6v20h-.6zM15,10h.6v20h-.6zM17,10h.6v20h-.6zM18,10h.6v20h-.6zM20,10h.6v20h-.6zM21,10h.6v20h-.6zM23,10h.6v20h-.6zM24,10h.6v20h-.6zM25,10h.6v20h-.6zM26,10h.6v20h-.6zM27,10h.6v20h-.6zM30,10h.6v20h-.6zM32,10h.6v20h-.6zM34,10h.6v20h-.6zM35,10h.6v20h-.6zM40,10h.6v20h-.6zM41,10h.6v20h-.6zM43,10h.6v20h-.6zM45,10h.6v20h-.6zM47,10h.6v20h-.6zM48,10h.6v20h-.6zM49,10h.6v20h-.6zM51,10h.6v20h-.6zM52,10h.6v20h-.6zM54,10h.6v20h-.6zM62,10h.6v20h-.6zM64,10h.6v20h-.6zM65,10h.6v20h-.6zM66,10h.6v20h-.6zM67,10h.6v20h-.6zM68,10h.6v20h-.6zM72,10h.6v20h-.6zM74,10h.6v20h-.6zM75,10h.6v20h-.6zM76,10h.6v20h-.6zM77,10h.6v20h-.6zM80,10h.6v20h-.6zM81,10h.6v20h-.6zM83,10h.6v20h-.6zM84,10h.6v20h-.6zM85,10h.6v20h-.6zM86,10h.6v20h-.6zM87,10h.6v20h-.6zM89,10h.6v20h-.6zM90,10h.6v20h-.6zM92,10h.6v20h-.6zM93,10h.6v20h-.6zM94,10h.6v20h-.6zM95,10h.6v20h-.6zM96,10h.6v20h-.6zM97,10h.6v20h-.6zM1,0h.6v40h-.6zM6,0h.6v40h-.6zM13,0h.6v40h-.6zM16,0h.6v40h-.6zM31,0h.6v40h-.6zM39,0h.6v40h-.6zM44,0h.6v40h-.6zM46,0h.6v40h-.6zM50,0h.6v40h-.6zM57,0h.6v40h-.6zM58,0h.6v40h-.6zM59,0h.6v40h-.6zM60,0h.6v40h-.6zM79,0h.6v40h-.6z",
+   "indian_path": "M33,10h.6v20h-.6zM63,10h.6v20h-.6zM82,10h.6v20h-.6zM98,10h.6v20h-.6z"
+  },
+  {
+   "year": 2017,
+   "entries": 162,
+   "source": "Apple Music + Spotify",
+   "top": [
+    "John Mayer"
+   ],
+   "top_count": 14,
+   "also": [
+    {
+     "name": "Pearl Jam",
+     "count": 7
+    },
+    {
+     "name": "Red Hot Chili Peppers",
+     "count": 6
+    },
+    {
+     "name": "Led Zeppelin",
+     "count": 5
+    }
+   ],
+   "indian": 7,
+   "rock": 62,
+   "other_path": "M1,10h.6v20h-.6zM4,10h.6v20h-.6zM10,10h.6v20h-.6zM11,10h.6v20h-.6zM15,10h.6v20h-.6zM16,10h.6v20h-.6zM19,10h.6v20h-.6zM25,10h.6v20h-.6zM26,10h.6v20h-.6zM30,10h.6v20h-.6zM31,10h.6v20h-.6zM32,10h.6v20h-.6zM34,10h.6v20h-.6zM35,10h.6v20h-.6zM37,10h.6v20h-.6zM38,10h.6v20h-.6zM39,10h.6v20h-.6zM40,10h.6v20h-.6zM42,10h.6v20h-.6zM44,10h.6v20h-.6zM50,10h.6v20h-.6zM53,10h.6v20h-.6zM56,10h.6v20h-.6zM61,10h.6v20h-.6zM73,10h.6v20h-.6zM76,10h.6v20h-.6zM77,10h.6v20h-.6zM80,10h.6v20h-.6zM84,10h.6v20h-.6zM95,10h.6v20h-.6zM101,10h.6v20h-.6zM104,10h.6v20h-.6zM108,10h.6v20h-.6zM109,10h.6v20h-.6zM117,10h.6v20h-.6zM123,10h.6v20h-.6zM124,10h.6v20h-.6zM126,10h.6v20h-.6zM128,10h.6v20h-.6zM130,10h.6v20h-.6zM140,10h.6v20h-.6zM141,10h.6v20h-.6zM142,10h.6v20h-.6zM145,10h.6v20h-.6zM147,10h.6v20h-.6zM153,10h.6v20h-.6zM159,10h.6v20h-.6zM23,0h.6v40h-.6zM82,0h.6v40h-.6zM97,0h.6v40h-.6zM137,0h.6v40h-.6z",
+   "rock_path": "M0,10h.6v20h-.6zM2,10h.6v20h-.6zM3,10h.6v20h-.6zM7,10h.6v20h-.6zM8,10h.6v20h-.6zM12,10h.6v20h-.6zM13,10h.6v20h-.6zM14,10h.6v20h-.6zM18,10h.6v20h-.6zM20,10h.6v20h-.6zM21,10h.6v20h-.6zM22,10h.6v20h-.6zM24,10h.6v20h-.6zM27,10h.6v20h-.6zM28,10h.6v20h-.6zM29,10h.6v20h-.6zM33,10h.6v20h-.6zM36,10h.6v20h-.6zM41,10h.6v20h-.6zM43,10h.6v20h-.6zM46,10h.6v20h-.6zM47,10h.6v20h-.6zM48,10h.6v20h-.6zM49,10h.6v20h-.6zM51,10h.6v20h-.6zM52,10h.6v20h-.6zM54,10h.6v20h-.6zM55,10h.6v20h-.6zM57,10h.6v20h-.6zM58,10h.6v20h-.6zM60,10h.6v20h-.6zM62,10h.6v20h-.6zM63,10h.6v20h-.6zM65,10h.6v20h-.6zM66,10h.6v20h-.6zM67,10h.6v20h-.6zM68,10h.6v20h-.6zM70,10h.6v20h-.6zM72,10h.6v20h-.6zM75,10h.6v20h-.6zM78,10h.6v20h-.6zM79,10h.6v20h-.6zM81,10h.6v20h-.6zM83,10h.6v20h-.6zM86,10h.6v20h-.6zM88,10h.6v20h-.6zM89,10h.6v20h-.6zM90,10h.6v20h-.6zM91,10h.6v20h-.6zM92,10h.6v20h-.6zM93,10h.6v20h-.6zM94,10h.6v20h-.6zM96,10h.6v20h-.6zM98,10h.6v20h-.6zM99,10h.6v20h-.6zM100,10h.6v20h-.6zM103,10h.6v20h-.6zM105,10h.6v20h-.6zM106,10h.6v20h-.6zM107,10h.6v20h-.6zM113,10h.6v20h-.6zM114,10h.6v20h-.6zM115,10h.6v20h-.6zM116,10h.6v20h-.6zM118,10h.6v20h-.6zM119,10h.6v20h-.6zM120,10h.6v20h-.6zM121,10h.6v20h-.6zM122,10h.6v20h-.6zM125,10h.6v20h-.6zM127,10h.6v20h-.6zM129,10h.6v20h-.6zM131,10h.6v20h-.6zM132,10h.6v20h-.6zM134,10h.6v20h-.6zM135,10h.6v20h-.6zM136,10h.6v20h-.6zM139,10h.6v20h-.6zM143,10h.6v20h-.6zM144,10h.6v20h-.6zM146,10h.6v20h-.6zM148,10h.6v20h-.6zM149,10h.6v20h-.6zM150,10h.6v20h-.6zM154,10h.6v20h-.6zM155,10h.6v20h-.6zM156,10h.6v20h-.6zM157,10h.6v20h-.6zM160,10h.6v20h-.6zM161,10h.6v20h-.6zM5,0h.6v40h-.6zM6,0h.6v40h-.6zM9,0h.6v40h-.6zM64,0h.6v40h-.6zM69,0h.6v40h-.6zM74,0h.6v40h-.6zM85,0h.6v40h-.6zM102,0h.6v40h-.6zM111,0h.6v40h-.6zM112,0h.6v40h-.6z",
+   "indian_path": "M17,10h.6v20h-.6zM45,10h.6v20h-.6zM59,10h.6v20h-.6zM71,10h.6v20h-.6zM87,10h.6v20h-.6zM110,10h.6v20h-.6zM133,10h.6v20h-.6zM138,10h.6v20h-.6zM151,10h.6v20h-.6zM152,10h.6v20h-.6zM158,10h.6v20h-.6z"
+  },
+  {
+   "year": 2018,
+   "entries": 98,
+   "source": "Spotify",
+   "top": [
+    "Maroon 5"
+   ],
+   "top_count": 7,
+   "also": [
+    {
+     "name": "Led Zeppelin",
+     "count": 5
+    },
+    {
+     "name": "Steven Wilson",
+     "count": 3
+    },
+    {
+     "name": "Pritam",
+     "count": 2
+    }
+   ],
+   "indian": 21,
+   "rock": 39,
+   "other_path": "M1,10h.6v20h-.6zM3,10h.6v20h-.6zM10,10h.6v20h-.6zM12,10h.6v20h-.6zM13,10h.6v20h-.6zM14,10h.6v20h-.6zM17,10h.6v20h-.6zM23,10h.6v20h-.6zM28,10h.6v20h-.6zM31,10h.6v20h-.6zM33,10h.6v20h-.6zM35,10h.6v20h-.6zM39,10h.6v20h-.6zM46,10h.6v20h-.6zM48,10h.6v20h-.6zM49,10h.6v20h-.6zM50,10h.6v20h-.6zM53,10h.6v20h-.6zM55,10h.6v20h-.6zM58,10h.6v20h-.6zM62,10h.6v20h-.6zM63,10h.6v20h-.6zM66,10h.6v20h-.6zM71,10h.6v20h-.6zM74,10h.6v20h-.6zM75,10h.6v20h-.6zM81,10h.6v20h-.6zM85,10h.6v20h-.6zM86,10h.6v20h-.6zM91,10h.6v20h-.6zM92,10h.6v20h-.6zM93,10h.6v20h-.6zM2,0h.6v40h-.6zM24,0h.6v40h-.6zM34,0h.6v40h-.6zM56,0h.6v40h-.6zM67,0h.6v40h-.6zM82,0h.6v40h-.6zM95,0h.6v40h-.6z",
+   "rock_path": "M4,10h.6v20h-.6zM7,10h.6v20h-.6zM9,10h.6v20h-.6zM11,10h.6v20h-.6zM15,10h.6v20h-.6zM16,10h.6v20h-.6zM18,10h.6v20h-.6zM19,10h.6v20h-.6zM21,10h.6v20h-.6zM26,10h.6v20h-.6zM27,10h.6v20h-.6zM29,10h.6v20h-.6zM30,10h.6v20h-.6zM32,10h.6v20h-.6zM42,10h.6v20h-.6zM43,10h.6v20h-.6zM44,10h.6v20h-.6zM45,10h.6v20h-.6zM47,10h.6v20h-.6zM52,10h.6v20h-.6zM54,10h.6v20h-.6zM57,10h.6v20h-.6zM59,10h.6v20h-.6zM61,10h.6v20h-.6zM65,10h.6v20h-.6zM68,10h.6v20h-.6zM69,10h.6v20h-.6zM70,10h.6v20h-.6zM76,10h.6v20h-.6zM77,10h.6v20h-.6zM78,10h.6v20h-.6zM79,10h.6v20h-.6zM80,10h.6v20h-.6zM83,10h.6v20h-.6zM87,10h.6v20h-.6zM89,10h.6v20h-.6zM96,10h.6v20h-.6zM97,10h.6v20h-.6z",
+   "indian_path": "M0,10h.6v20h-.6zM5,10h.6v20h-.6zM6,10h.6v20h-.6zM8,10h.6v20h-.6zM20,10h.6v20h-.6zM22,10h.6v20h-.6zM25,10h.6v20h-.6zM36,10h.6v20h-.6zM37,10h.6v20h-.6zM38,10h.6v20h-.6zM40,10h.6v20h-.6zM41,10h.6v20h-.6zM51,10h.6v20h-.6zM60,10h.6v20h-.6zM64,10h.6v20h-.6zM72,10h.6v20h-.6zM73,10h.6v20h-.6zM84,10h.6v20h-.6zM88,10h.6v20h-.6zM90,10h.6v20h-.6zM94,10h.6v20h-.6z"
+  },
+  {
+   "year": 2019,
+   "entries": 93,
+   "source": "Spotify",
+   "top": [
+    "Pearl Jam"
+   ],
+   "top_count": 11,
+   "also": [
+    {
+     "name": "The Black Keys",
+     "count": 9
+    },
+    {
+     "name": "The White Stripes",
+     "count": 5
+    },
+    {
+     "name": "The Local Train",
+     "count": 4
+    }
+   ],
+   "indian": 25,
+   "rock": 61,
+   "other_path": "M7,10h.6v20h-.6zM14,10h.6v20h-.6zM18,10h.6v20h-.6zM25,10h.6v20h-.6zM34,10h.6v20h-.6zM46,10h.6v20h-.6zM54,10h.6v20h-.6zM56,10h.6v20h-.6zM67,10h.6v20h-.6zM72,10h.6v20h-.6zM75,10h.6v20h-.6zM87,10h.6v20h-.6zM89,10h.6v20h-.6z",
+   "rock_path": "M0,10h.6v20h-.6zM1,10h.6v20h-.6zM2,10h.6v20h-.6zM3,10h.6v20h-.6zM4,10h.6v20h-.6zM5,10h.6v20h-.6zM6,10h.6v20h-.6zM10,10h.6v20h-.6zM13,10h.6v20h-.6zM16,10h.6v20h-.6zM19,10h.6v20h-.6zM20,10h.6v20h-.6zM22,10h.6v20h-.6zM24,10h.6v20h-.6zM27,10h.6v20h-.6zM28,10h.6v20h-.6zM29,10h.6v20h-.6zM31,10h.6v20h-.6zM33,10h.6v20h-.6zM35,10h.6v20h-.6zM37,10h.6v20h-.6zM38,10h.6v20h-.6zM39,10h.6v20h-.6zM40,10h.6v20h-.6zM41,10h.6v20h-.6zM42,10h.6v20h-.6zM43,10h.6v20h-.6zM45,10h.6v20h-.6zM47,10h.6v20h-.6zM48,10h.6v20h-.6zM50,10h.6v20h-.6zM59,10h.6v20h-.6zM60,10h.6v20h-.6zM62,10h.6v20h-.6zM63,10h.6v20h-.6zM66,10h.6v20h-.6zM69,10h.6v20h-.6zM71,10h.6v20h-.6zM74,10h.6v20h-.6zM81,10h.6v20h-.6zM83,10h.6v20h-.6zM84,10h.6v20h-.6zM85,10h.6v20h-.6zM88,10h.6v20h-.6zM90,10h.6v20h-.6zM91,10h.6v20h-.6zM11,0h.6v40h-.6zM15,0h.6v40h-.6zM21,0h.6v40h-.6zM30,0h.6v40h-.6zM53,0h.6v40h-.6zM57,0h.6v40h-.6zM61,0h.6v40h-.6zM65,0h.6v40h-.6zM70,0h.6v40h-.6zM76,0h.6v40h-.6zM80,0h.6v40h-.6z",
+   "indian_path": "M8,10h.6v20h-.6zM9,10h.6v20h-.6zM12,10h.6v20h-.6zM17,10h.6v20h-.6zM23,10h.6v20h-.6zM26,10h.6v20h-.6zM32,10h.6v20h-.6zM36,10h.6v20h-.6zM44,10h.6v20h-.6zM49,10h.6v20h-.6zM51,10h.6v20h-.6zM52,10h.6v20h-.6zM55,10h.6v20h-.6zM58,10h.6v20h-.6zM64,10h.6v20h-.6zM68,10h.6v20h-.6zM73,10h.6v20h-.6zM77,10h.6v20h-.6zM78,10h.6v20h-.6zM79,10h.6v20h-.6zM82,10h.6v20h-.6zM86,10h.6v20h-.6zM92,10h.6v20h-.6z"
+  },
+  {
+   "year": 2020,
+   "entries": 97,
+   "source": "Spotify",
+   "top": [
+    "Pearl Jam"
+   ],
+   "top_count": 12,
+   "also": [
+    {
+     "name": "Khalid",
+     "count": 6
+    },
+    {
+     "name": "Ritviz",
+     "count": 5
+    },
+    {
+     "name": "Arctic Monkeys",
+     "count": 5
+    }
+   ],
+   "indian": 28,
+   "rock": 43,
+   "other_path": "M3,10h.6v20h-.6zM6,10h.6v20h-.6zM15,10h.6v20h-.6zM20,10h.6v20h-.6zM21,10h.6v20h-.6zM23,10h.6v20h-.6zM34,10h.6v20h-.6zM42,10h.6v20h-.6zM46,10h.6v20h-.6zM50,10h.6v20h-.6zM54,10h.6v20h-.6zM55,10h.6v20h-.6zM61,10h.6v20h-.6zM62,10h.6v20h-.6zM65,10h.6v20h-.6zM72,10h.6v20h-.6zM73,10h.6v20h-.6zM76,10h.6v20h-.6zM77,10h.6v20h-.6zM80,10h.6v20h-.6zM81,10h.6v20h-.6zM83,10h.6v20h-.6zM85,10h.6v20h-.6zM90,10h.6v20h-.6zM91,10h.6v20h-.6zM93,10h.6v20h-.6zM94,10h.6v20h-.6zM96,10h.6v20h-.6z",
+   "rock_path": "M5,10h.6v20h-.6zM8,10h.6v20h-.6zM9,10h.6v20h-.6zM14,10h.6v20h-.6zM18,10h.6v20h-.6zM19,10h.6v20h-.6zM22,10h.6v20h-.6zM24,10h.6v20h-.6zM25,10h.6v20h-.6zM26,10h.6v20h-.6zM27,10h.6v20h-.6zM30,10h.6v20h-.6zM32,10h.6v20h-.6zM36,10h.6v20h-.6zM39,10h.6v20h-.6zM40,10h.6v20h-.6zM47,10h.6v20h-.6zM48,10h.6v20h-.6zM51,10h.6v20h-.6zM56,10h.6v20h-.6zM58,10h.6v20h-.6zM63,10h.6v20h-.6zM67,10h.6v20h-.6zM68,10h.6v20h-.6zM70,10h.6v20h-.6zM71,10h.6v20h-.6zM78,10h.6v20h-.6zM88,10h.6v20h-.6zM89,10h.6v20h-.6zM92,10h.6v20h-.6zM0,0h.6v40h-.6zM2,0h.6v40h-.6zM29,0h.6v40h-.6zM33,0h.6v40h-.6zM37,0h.6v40h-.6zM41,0h.6v40h-.6zM45,0h.6v40h-.6zM49,0h.6v40h-.6zM53,0h.6v40h-.6zM57,0h.6v40h-.6zM60,0h.6v40h-.6zM87,0h.6v40h-.6z",
+   "indian_path": "M1,10h.6v20h-.6zM4,10h.6v20h-.6zM7,10h.6v20h-.6zM10,10h.6v20h-.6zM11,10h.6v20h-.6zM12,10h.6v20h-.6zM13,10h.6v20h-.6zM16,10h.6v20h-.6zM17,10h.6v20h-.6zM28,10h.6v20h-.6zM31,10h.6v20h-.6zM35,10h.6v20h-.6zM38,10h.6v20h-.6zM43,10h.6v20h-.6zM44,10h.6v20h-.6zM52,10h.6v20h-.6zM59,10h.6v20h-.6zM64,10h.6v20h-.6zM66,10h.6v20h-.6zM69,10h.6v20h-.6zM74,10h.6v20h-.6zM75,10h.6v20h-.6zM79,10h.6v20h-.6zM82,10h.6v20h-.6zM84,10h.6v20h-.6zM86,10h.6v20h-.6zM95,10h.6v20h-.6z"
+  },
+  {
+   "year": 2021,
+   "entries": 97,
+   "source": "Spotify",
+   "top": [
+    "John Mayer"
+   ],
+   "top_count": 9,
+   "also": [
+    {
+     "name": "Childish Gambino",
+     "count": 5
+    },
+    {
+     "name": "Diljit Dosanjh",
+     "count": 4
+    },
+    {
+     "name": "Daft Punk",
+     "count": 4
+    }
+   ],
+   "indian": 16,
+   "rock": 33,
+   "other_path": "M3,10h.6v20h-.6zM8,10h.6v20h-.6zM12,10h.6v20h-.6zM15,10h.6v20h-.6zM16,10h.6v20h-.6zM20,10h.6v20h-.6zM25,10h.6v20h-.6zM27,10h.6v20h-.6zM30,10h.6v20h-.6zM31,10h.6v20h-.6zM34,10h.6v20h-.6zM35,10h.6v20h-.6zM37,10h.6v20h-.6zM38,10h.6v20h-.6zM39,10h.6v20h-.6zM42,10h.6v20h-.6zM43,10h.6v20h-.6zM44,10h.6v20h-.6zM45,10h.6v20h-.6zM46,10h.6v20h-.6zM48,10h.6v20h-.6zM50,10h.6v20h-.6zM52,10h.6v20h-.6zM59,10h.6v20h-.6zM60,10h.6v20h-.6zM61,10h.6v20h-.6zM68,10h.6v20h-.6zM69,10h.6v20h-.6zM71,10h.6v20h-.6zM74,10h.6v20h-.6zM76,10h.6v20h-.6zM77,10h.6v20h-.6zM80,10h.6v20h-.6zM81,10h.6v20h-.6zM82,10h.6v20h-.6zM83,10h.6v20h-.6zM84,10h.6v20h-.6zM85,10h.6v20h-.6zM89,10h.6v20h-.6zM95,10h.6v20h-.6zM0,0h.6v40h-.6zM2,0h.6v40h-.6zM6,0h.6v40h-.6zM10,0h.6v40h-.6zM14,0h.6v40h-.6zM19,0h.6v40h-.6zM23,0h.6v40h-.6zM32,0h.6v40h-.6zM51,0h.6v40h-.6z",
+   "rock_path": "M11,10h.6v20h-.6zM13,10h.6v20h-.6zM17,10h.6v20h-.6zM18,10h.6v20h-.6zM22,10h.6v20h-.6zM28,10h.6v20h-.6zM29,10h.6v20h-.6zM33,10h.6v20h-.6zM40,10h.6v20h-.6zM41,10h.6v20h-.6zM47,10h.6v20h-.6zM49,10h.6v20h-.6zM54,10h.6v20h-.6zM55,10h.6v20h-.6zM56,10h.6v20h-.6zM58,10h.6v20h-.6zM62,10h.6v20h-.6zM63,10h.6v20h-.6zM64,10h.6v20h-.6zM65,10h.6v20h-.6zM66,10h.6v20h-.6zM67,10h.6v20h-.6zM70,10h.6v20h-.6zM72,10h.6v20h-.6zM73,10h.6v20h-.6zM75,10h.6v20h-.6zM78,10h.6v20h-.6zM79,10h.6v20h-.6zM86,10h.6v20h-.6zM87,10h.6v20h-.6zM88,10h.6v20h-.6zM91,10h.6v20h-.6z",
+   "indian_path": "M1,10h.6v20h-.6zM4,10h.6v20h-.6zM5,10h.6v20h-.6zM7,10h.6v20h-.6zM9,10h.6v20h-.6zM21,10h.6v20h-.6zM24,10h.6v20h-.6zM26,10h.6v20h-.6zM36,10h.6v20h-.6zM53,10h.6v20h-.6zM57,10h.6v20h-.6zM90,10h.6v20h-.6zM92,10h.6v20h-.6zM93,10h.6v20h-.6zM94,10h.6v20h-.6zM96,10h.6v20h-.6z"
+  },
+  {
+   "year": 2022,
+   "entries": 117,
+   "source": "Apple Music + Spotify",
+   "top": [
+    "Kishore Kumar"
+   ],
+   "top_count": 13,
+   "also": [
+    {
+     "name": "Glass Animals",
+     "count": 9
+    },
+    {
+     "name": "The Weeknd",
+     "count": 7
+    },
+    {
+     "name": "Cage The Elephant",
+     "count": 5
+    }
+   ],
+   "indian": 33,
+   "rock": 34,
+   "other_path": "M3,10h.6v20h-.6zM4,10h.6v20h-.6zM20,10h.6v20h-.6zM23,10h.6v20h-.6zM25,10h.6v20h-.6zM26,10h.6v20h-.6zM27,10h.6v20h-.6zM34,10h.6v20h-.6zM37,10h.6v20h-.6zM39,10h.6v20h-.6zM46,10h.6v20h-.6zM54,10h.6v20h-.6zM55,10h.6v20h-.6zM58,10h.6v20h-.6zM60,10h.6v20h-.6zM64,10h.6v20h-.6zM65,10h.6v20h-.6zM68,10h.6v20h-.6zM70,10h.6v20h-.6zM75,10h.6v20h-.6zM79,10h.6v20h-.6zM81,10h.6v20h-.6zM82,10h.6v20h-.6zM84,10h.6v20h-.6zM87,10h.6v20h-.6zM88,10h.6v20h-.6zM90,10h.6v20h-.6zM98,10h.6v20h-.6zM101,10h.6v20h-.6zM102,10h.6v20h-.6zM103,10h.6v20h-.6zM104,10h.6v20h-.6zM106,10h.6v20h-.6zM109,10h.6v20h-.6zM110,10h.6v20h-.6zM112,10h.6v20h-.6zM113,10h.6v20h-.6zM116,10h.6v20h-.6z",
+   "rock_path": "M0,10h.6v20h-.6zM1,10h.6v20h-.6zM5,10h.6v20h-.6zM6,10h.6v20h-.6zM9,10h.6v20h-.6zM10,10h.6v20h-.6zM11,10h.6v20h-.6zM14,10h.6v20h-.6zM17,10h.6v20h-.6zM18,10h.6v20h-.6zM19,10h.6v20h-.6zM28,10h.6v20h-.6zM29,10h.6v20h-.6zM30,10h.6v20h-.6zM32,10h.6v20h-.6zM33,10h.6v20h-.6zM36,10h.6v20h-.6zM41,10h.6v20h-.6zM45,10h.6v20h-.6zM48,10h.6v20h-.6zM49,10h.6v20h-.6zM50,10h.6v20h-.6zM52,10h.6v20h-.6zM56,10h.6v20h-.6zM57,10h.6v20h-.6zM59,10h.6v20h-.6zM61,10h.6v20h-.6zM66,10h.6v20h-.6zM71,10h.6v20h-.6zM73,10h.6v20h-.6zM74,10h.6v20h-.6zM76,10h.6v20h-.6zM77,10h.6v20h-.6zM91,10h.6v20h-.6zM93,10h.6v20h-.6zM95,10h.6v20h-.6zM96,10h.6v20h-.6zM97,10h.6v20h-.6zM105,10h.6v20h-.6zM108,10h.6v20h-.6z",
+   "indian_path": "M2,10h.6v20h-.6zM7,10h.6v20h-.6zM12,10h.6v20h-.6zM15,10h.6v20h-.6zM16,10h.6v20h-.6zM22,10h.6v20h-.6zM24,10h.6v20h-.6zM38,10h.6v20h-.6zM40,10h.6v20h-.6zM43,10h.6v20h-.6zM44,10h.6v20h-.6zM51,10h.6v20h-.6zM53,10h.6v20h-.6zM62,10h.6v20h-.6zM63,10h.6v20h-.6zM67,10h.6v20h-.6zM69,10h.6v20h-.6zM78,10h.6v20h-.6zM83,10h.6v20h-.6zM86,10h.6v20h-.6zM89,10h.6v20h-.6zM92,10h.6v20h-.6zM94,10h.6v20h-.6zM99,10h.6v20h-.6zM100,10h.6v20h-.6zM114,10h.6v20h-.6zM8,0h.6v40h-.6zM13,0h.6v40h-.6zM21,0h.6v40h-.6zM31,0h.6v40h-.6zM35,0h.6v40h-.6zM42,0h.6v40h-.6zM47,0h.6v40h-.6zM72,0h.6v40h-.6zM80,0h.6v40h-.6zM85,0h.6v40h-.6zM107,0h.6v40h-.6zM111,0h.6v40h-.6zM115,0h.6v40h-.6z"
+  },
+  {
+   "year": 2023,
+   "entries": 99,
+   "source": "Apple Music",
+   "top": [
+    "GoGo Penguin"
+   ],
+   "top_count": 13,
+   "also": [
+    {
+     "name": "Gorillaz",
+     "count": 7
+    },
+    {
+     "name": "Pearl Jam",
+     "count": 5
+    },
+    {
+     "name": "Shubh",
+     "count": 4
+    }
+   ],
+   "indian": 49,
+   "rock": 21,
+   "other_path": "M0,10h.6v20h-.6zM8,10h.6v20h-.6zM14,10h.6v20h-.6zM15,10h.6v20h-.6zM31,10h.6v20h-.6zM33,10h.6v20h-.6zM34,10h.6v20h-.6zM39,10h.6v20h-.6zM40,10h.6v20h-.6zM44,10h.6v20h-.6zM49,10h.6v20h-.6zM51,10h.6v20h-.6zM75,10h.6v20h-.6zM80,10h.6v20h-.6zM82,10h.6v20h-.6zM89,10h.6v20h-.6zM13,0h.6v40h-.6zM27,0h.6v40h-.6zM29,0h.6v40h-.6zM37,0h.6v40h-.6zM42,0h.6v40h-.6zM43,0h.6v40h-.6zM45,0h.6v40h-.6zM54,0h.6v40h-.6zM55,0h.6v40h-.6zM56,0h.6v40h-.6zM92,0h.6v40h-.6zM93,0h.6v40h-.6zM94,0h.6v40h-.6z",
+   "rock_path": "M5,10h.6v20h-.6zM9,10h.6v20h-.6zM12,10h.6v20h-.6zM17,10h.6v20h-.6zM23,10h.6v20h-.6zM24,10h.6v20h-.6zM28,10h.6v20h-.6zM48,10h.6v20h-.6zM59,10h.6v20h-.6zM60,10h.6v20h-.6zM61,10h.6v20h-.6zM65,10h.6v20h-.6zM66,10h.6v20h-.6zM67,10h.6v20h-.6zM68,10h.6v20h-.6zM74,10h.6v20h-.6zM76,10h.6v20h-.6zM79,10h.6v20h-.6zM86,10h.6v20h-.6zM87,10h.6v20h-.6zM88,10h.6v20h-.6z",
+   "indian_path": "M1,10h.6v20h-.6zM2,10h.6v20h-.6zM3,10h.6v20h-.6zM4,10h.6v20h-.6zM6,10h.6v20h-.6zM7,10h.6v20h-.6zM10,10h.6v20h-.6zM11,10h.6v20h-.6zM16,10h.6v20h-.6zM18,10h.6v20h-.6zM19,10h.6v20h-.6zM20,10h.6v20h-.6zM21,10h.6v20h-.6zM22,10h.6v20h-.6zM25,10h.6v20h-.6zM26,10h.6v20h-.6zM30,10h.6v20h-.6zM32,10h.6v20h-.6zM35,10h.6v20h-.6zM36,10h.6v20h-.6zM38,10h.6v20h-.6zM41,10h.6v20h-.6zM46,10h.6v20h-.6zM47,10h.6v20h-.6zM50,10h.6v20h-.6zM52,10h.6v20h-.6zM53,10h.6v20h-.6zM57,10h.6v20h-.6zM58,10h.6v20h-.6zM62,10h.6v20h-.6zM63,10h.6v20h-.6zM64,10h.6v20h-.6zM69,10h.6v20h-.6zM70,10h.6v20h-.6zM71,10h.6v20h-.6zM72,10h.6v20h-.6zM73,10h.6v20h-.6zM77,10h.6v20h-.6zM78,10h.6v20h-.6zM81,10h.6v20h-.6zM83,10h.6v20h-.6zM84,10h.6v20h-.6zM85,10h.6v20h-.6zM90,10h.6v20h-.6zM91,10h.6v20h-.6zM95,10h.6v20h-.6zM96,10h.6v20h-.6zM97,10h.6v20h-.6zM98,10h.6v20h-.6z"
+  },
+  {
+   "year": 2024,
+   "entries": 100,
+   "source": "Apple Music",
+   "top": [
+    "Peter Cat Recording Co."
+   ],
+   "top_count": 17,
+   "also": [
+    {
+     "name": "Wu-Tang Clan",
+     "count": 6
+    },
+    {
+     "name": "GoGo Penguin",
+     "count": 6
+    },
+    {
+     "name": "Pearl Jam",
+     "count": 4
+    }
+   ],
+   "indian": 48,
+   "rock": 20,
+   "other_path": "M2,10h.6v20h-.6zM4,10h.6v20h-.6zM5,10h.6v20h-.6zM6,10h.6v20h-.6zM10,10h.6v20h-.6zM12,10h.6v20h-.6zM15,10h.6v20h-.6zM22,10h.6v20h-.6zM28,10h.6v20h-.6zM29,10h.6v20h-.6zM39,10h.6v20h-.6zM40,10h.6v20h-.6zM44,10h.6v20h-.6zM49,10h.6v20h-.6zM55,10h.6v20h-.6zM56,10h.6v20h-.6zM57,10h.6v20h-.6zM63,10h.6v20h-.6zM67,10h.6v20h-.6zM68,10h.6v20h-.6zM71,10h.6v20h-.6zM73,10h.6v20h-.6zM75,10h.6v20h-.6zM83,10h.6v20h-.6zM84,10h.6v20h-.6zM85,10h.6v20h-.6zM86,10h.6v20h-.6zM87,10h.6v20h-.6zM89,10h.6v20h-.6zM90,10h.6v20h-.6zM92,10h.6v20h-.6zM98,10h.6v20h-.6z",
+   "rock_path": "M7,10h.6v20h-.6zM8,10h.6v20h-.6zM9,10h.6v20h-.6zM17,10h.6v20h-.6zM18,10h.6v20h-.6zM24,10h.6v20h-.6zM27,10h.6v20h-.6zM30,10h.6v20h-.6zM33,10h.6v20h-.6zM38,10h.6v20h-.6zM46,10h.6v20h-.6zM47,10h.6v20h-.6zM54,10h.6v20h-.6zM62,10h.6v20h-.6zM66,10h.6v20h-.6zM76,10h.6v20h-.6zM78,10h.6v20h-.6zM79,10h.6v20h-.6zM96,10h.6v20h-.6zM97,10h.6v20h-.6z",
+   "indian_path": "M0,10h.6v20h-.6zM3,10h.6v20h-.6zM11,10h.6v20h-.6zM16,10h.6v20h-.6zM21,10h.6v20h-.6zM23,10h.6v20h-.6zM31,10h.6v20h-.6zM32,10h.6v20h-.6zM35,10h.6v20h-.6zM37,10h.6v20h-.6zM41,10h.6v20h-.6zM42,10h.6v20h-.6zM45,10h.6v20h-.6zM48,10h.6v20h-.6zM51,10h.6v20h-.6zM58,10h.6v20h-.6zM60,10h.6v20h-.6zM61,10h.6v20h-.6zM64,10h.6v20h-.6zM65,10h.6v20h-.6zM69,10h.6v20h-.6zM70,10h.6v20h-.6zM72,10h.6v20h-.6zM77,10h.6v20h-.6zM80,10h.6v20h-.6zM81,10h.6v20h-.6zM82,10h.6v20h-.6zM88,10h.6v20h-.6zM93,10h.6v20h-.6zM94,10h.6v20h-.6zM99,10h.6v20h-.6zM1,0h.6v40h-.6zM13,0h.6v40h-.6zM14,0h.6v40h-.6zM19,0h.6v40h-.6zM20,0h.6v40h-.6zM25,0h.6v40h-.6zM26,0h.6v40h-.6zM34,0h.6v40h-.6zM36,0h.6v40h-.6zM43,0h.6v40h-.6zM50,0h.6v40h-.6zM52,0h.6v40h-.6zM53,0h.6v40h-.6zM59,0h.6v40h-.6zM74,0h.6v40h-.6zM91,0h.6v40h-.6zM95,0h.6v40h-.6z"
+  },
+  {
+   "year": 2025,
+   "entries": 100,
+   "source": "Apple Music",
+   "top": [
+    "Pritam",
+    "Red Hot Chili Peppers"
+   ],
+   "top_count": 6,
+   "also": [
+    {
+     "name": "Linkin Park",
+     "count": 5
+    },
+    {
+     "name": "Harry Styles",
+     "count": 4
+    },
+    {
+     "name": "Eminem",
+     "count": 4
+    }
+   ],
+   "indian": 43,
+   "rock": 30,
+   "other_path": "M0,10h.6v20h-.6zM1,10h.6v20h-.6zM2,10h.6v20h-.6zM6,10h.6v20h-.6zM7,10h.6v20h-.6zM14,10h.6v20h-.6zM15,10h.6v20h-.6zM23,10h.6v20h-.6zM34,10h.6v20h-.6zM37,10h.6v20h-.6zM42,10h.6v20h-.6zM48,10h.6v20h-.6zM52,10h.6v20h-.6zM53,10h.6v20h-.6zM58,10h.6v20h-.6zM60,10h.6v20h-.6zM61,10h.6v20h-.6zM63,10h.6v20h-.6zM68,10h.6v20h-.6zM74,10h.6v20h-.6zM77,10h.6v20h-.6zM78,10h.6v20h-.6zM83,10h.6v20h-.6zM84,10h.6v20h-.6zM91,10h.6v20h-.6zM93,10h.6v20h-.6zM95,10h.6v20h-.6z",
+   "rock_path": "M20,10h.6v20h-.6zM26,10h.6v20h-.6zM29,10h.6v20h-.6zM36,10h.6v20h-.6zM39,10h.6v20h-.6zM40,10h.6v20h-.6zM45,10h.6v20h-.6zM47,10h.6v20h-.6zM49,10h.6v20h-.6zM50,10h.6v20h-.6zM51,10h.6v20h-.6zM65,10h.6v20h-.6zM72,10h.6v20h-.6zM73,10h.6v20h-.6zM76,10h.6v20h-.6zM80,10h.6v20h-.6zM82,10h.6v20h-.6zM85,10h.6v20h-.6zM86,10h.6v20h-.6zM87,10h.6v20h-.6zM88,10h.6v20h-.6zM92,10h.6v20h-.6zM94,10h.6v20h-.6zM96,10h.6v20h-.6zM27,0h.6v40h-.6zM30,0h.6v40h-.6zM32,0h.6v40h-.6zM44,0h.6v40h-.6zM46,0h.6v40h-.6zM79,0h.6v40h-.6z",
+   "indian_path": "M3,10h.6v20h-.6zM4,10h.6v20h-.6zM5,10h.6v20h-.6zM8,10h.6v20h-.6zM9,10h.6v20h-.6zM12,10h.6v20h-.6zM13,10h.6v20h-.6zM16,10h.6v20h-.6zM17,10h.6v20h-.6zM18,10h.6v20h-.6zM19,10h.6v20h-.6zM21,10h.6v20h-.6zM22,10h.6v20h-.6zM24,10h.6v20h-.6zM25,10h.6v20h-.6zM28,10h.6v20h-.6zM31,10h.6v20h-.6zM33,10h.6v20h-.6zM35,10h.6v20h-.6zM38,10h.6v20h-.6zM41,10h.6v20h-.6zM43,10h.6v20h-.6zM54,10h.6v20h-.6zM55,10h.6v20h-.6zM56,10h.6v20h-.6zM62,10h.6v20h-.6zM66,10h.6v20h-.6zM67,10h.6v20h-.6zM69,10h.6v20h-.6zM70,10h.6v20h-.6zM71,10h.6v20h-.6zM75,10h.6v20h-.6zM89,10h.6v20h-.6zM90,10h.6v20h-.6zM97,10h.6v20h-.6zM98,10h.6v20h-.6zM99,10h.6v20h-.6zM10,0h.6v40h-.6zM11,0h.6v40h-.6zM57,0h.6v40h-.6zM59,0h.6v40h-.6zM64,0h.6v40h-.6zM81,0h.6v40h-.6z"
+  },
+  {
+   "year": 2026,
+   "entries": 120,
+   "source": "Apple Music + Spotify",
+   "top": [
+    "Shashwat Sachdev"
+   ],
+   "top_count": 17,
+   "also": [
+    {
+     "name": "Dhanda Nyoliwala",
+     "count": 8
+    },
+    {
+     "name": "alt-J",
+     "count": 7
+    },
+    {
+     "name": "Gorillaz",
+     "count": 7
+    }
+   ],
+   "indian": 55,
+   "rock": 26,
+   "other_path": "M0,10h.6v20h-.6zM28,10h.6v20h-.6zM38,10h.6v20h-.6zM39,10h.6v20h-.6zM41,10h.6v20h-.6zM42,10h.6v20h-.6zM49,10h.6v20h-.6zM51,10h.6v20h-.6zM57,10h.6v20h-.6zM60,10h.6v20h-.6zM64,10h.6v20h-.6zM65,10h.6v20h-.6zM67,10h.6v20h-.6zM83,10h.6v20h-.6zM84,10h.6v20h-.6zM92,10h.6v20h-.6zM96,10h.6v20h-.6zM100,10h.6v20h-.6zM101,10h.6v20h-.6zM103,10h.6v20h-.6zM104,10h.6v20h-.6zM106,10h.6v20h-.6zM113,10h.6v20h-.6z",
+   "rock_path": "M8,10h.6v20h-.6zM12,10h.6v20h-.6zM15,10h.6v20h-.6zM18,10h.6v20h-.6zM20,10h.6v20h-.6zM21,10h.6v20h-.6zM24,10h.6v20h-.6zM37,10h.6v20h-.6zM40,10h.6v20h-.6zM43,10h.6v20h-.6zM44,10h.6v20h-.6zM50,10h.6v20h-.6zM52,10h.6v20h-.6zM53,10h.6v20h-.6zM59,10h.6v20h-.6zM62,10h.6v20h-.6zM69,10h.6v20h-.6zM74,10h.6v20h-.6zM77,10h.6v20h-.6zM79,10h.6v20h-.6zM80,10h.6v20h-.6zM81,10h.6v20h-.6zM82,10h.6v20h-.6zM86,10h.6v20h-.6zM90,10h.6v20h-.6zM94,10h.6v20h-.6zM98,10h.6v20h-.6zM99,10h.6v20h-.6zM107,10h.6v20h-.6zM109,10h.6v20h-.6zM119,10h.6v20h-.6z",
+   "indian_path": "M3,10h.6v20h-.6zM5,10h.6v20h-.6zM7,10h.6v20h-.6zM10,10h.6v20h-.6zM11,10h.6v20h-.6zM14,10h.6v20h-.6zM16,10h.6v20h-.6zM17,10h.6v20h-.6zM22,10h.6v20h-.6zM23,10h.6v20h-.6zM25,10h.6v20h-.6zM29,10h.6v20h-.6zM30,10h.6v20h-.6zM31,10h.6v20h-.6zM33,10h.6v20h-.6zM35,10h.6v20h-.6zM36,10h.6v20h-.6zM45,10h.6v20h-.6zM46,10h.6v20h-.6zM47,10h.6v20h-.6zM48,10h.6v20h-.6zM54,10h.6v20h-.6zM55,10h.6v20h-.6zM58,10h.6v20h-.6zM61,10h.6v20h-.6zM63,10h.6v20h-.6zM66,10h.6v20h-.6zM68,10h.6v20h-.6zM70,10h.6v20h-.6zM72,10h.6v20h-.6zM73,10h.6v20h-.6zM75,10h.6v20h-.6zM78,10h.6v20h-.6zM85,10h.6v20h-.6zM87,10h.6v20h-.6zM88,10h.6v20h-.6zM89,10h.6v20h-.6zM91,10h.6v20h-.6zM93,10h.6v20h-.6zM95,10h.6v20h-.6zM97,10h.6v20h-.6zM102,10h.6v20h-.6zM108,10h.6v20h-.6zM111,10h.6v20h-.6zM112,10h.6v20h-.6zM114,10h.6v20h-.6zM115,10h.6v20h-.6zM117,10h.6v20h-.6zM118,10h.6v20h-.6zM1,0h.6v40h-.6zM2,0h.6v40h-.6zM4,0h.6v40h-.6zM6,0h.6v40h-.6zM9,0h.6v40h-.6zM13,0h.6v40h-.6zM19,0h.6v40h-.6zM26,0h.6v40h-.6zM27,0h.6v40h-.6zM32,0h.6v40h-.6zM34,0h.6v40h-.6zM56,0h.6v40h-.6zM71,0h.6v40h-.6zM76,0h.6v40h-.6zM105,0h.6v40h-.6zM110,0h.6v40h-.6zM116,0h.6v40h-.6z"
+  }
+ ],
+ "stayers": [
+  {
+   "name": "Pearl Jam",
+   "total": 51,
+   "years": 11,
+   "kind": "rock",
+   "counts": [
+    1,
+    2,
+    7,
+    2,
+    11,
+    12,
+    2,
+    4,
+    5,
+    4,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "John Mayer",
+   "total": 42,
+   "years": 10,
+   "kind": "other",
+   "counts": [
+    0,
+    1,
+    14,
+    1,
+    4,
+    4,
+    9,
+    3,
+    1,
+    1,
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Pritam",
+   "total": 19,
+   "years": 8,
+   "kind": "indian",
+   "counts": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    6,
+    6
+   ]
+  },
+  {
+   "name": "Eminem",
+   "total": 14,
+   "years": 8,
+   "kind": "other",
+   "counts": [
+    0,
+    1,
+    2,
+    2,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    4,
+    1
+   ]
+  },
+  {
+   "name": "Kishore Kumar",
+   "total": 25,
+   "years": 7,
+   "kind": "indian",
+   "counts": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    2,
+    1,
+    13,
+    3,
+    3,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Creedence Clearwater Revival",
+   "total": 14,
+   "years": 7,
+   "kind": "rock",
+   "counts": [
+    0,
+    2,
+    3,
+    2,
+    2,
+    1,
+    3,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Vishal-Shekhar",
+   "total": 10,
+   "years": 7,
+   "kind": "indian",
+   "counts": [
+    0,
+    0,
+    0,
+    1,
+    3,
+    1,
+    2,
+    1,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "Amit Trivedi",
+   "total": 7,
+   "years": 7,
+   "kind": "indian",
+   "counts": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ]
+  }
+ ]
+}

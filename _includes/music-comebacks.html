@@ -1,0 +1,10 @@
+{%- assign data = site.data.music_years -%}
+<table class="c-stayers c-comebacks">
+<caption class="sr-only">Songs that came back after five or more years away</caption>
+<thead><tr><th scope="col"><span class="sr-only">Song</span></th>{%- for y in data.years -%}<th scope="col"><span class="sr-only">{{ y.year }}</span><span aria-hidden="true">{{ y.year | modulo: 100 }}</span></th>{%- endfor -%}<th scope="col">Gap</th></tr></thead>
+<tbody>
+{%- for c in data.comebacks limit:6 -%}
+<tr class="is-{{ c.kind }}"><th scope="row">{{ c.song }}<small>{{ c.artist }}</small></th>{%- for here in c.on -%}{%- assign i = forloop.index0 -%}<td{% if i > c.left and i < c.back %} class="is-away"{% endif %}>{% if here %}<span class="sr-only">on the list</span><i style="--d:10" aria-hidden="true"></i>{% endif %}</td>{%- endfor -%}<td class="c-stayers__total">{{ c.gap }}</td></tr>
+{%- endfor -%}
+</tbody>
+</table>

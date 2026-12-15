@@ -1,0 +1,10 @@
+{%- assign data = site.data.music_years -%}
+<table class="c-stayers">
+<caption class="sr-only">Number of entries per year for every artist on seven or more yearly lists</caption>
+<thead><tr><th scope="col"><span class="sr-only">Artist</span></th>{%- for y in data.years -%}<th scope="col"><span class="sr-only">{{ y.year }}</span><span aria-hidden="true">{{ y.year | modulo: 100 }}</span></th>{%- endfor -%}<th scope="col">Years</th></tr></thead>
+<tbody>
+{%- for a in data.stayers -%}
+<tr class="is-{{ a.kind }}"><th scope="row">{{ a.name }}</th>{%- for c in a.counts -%}{%- assign yi = forloop.index0 -%}<td title="{{ a.name }}, {{ data.years[yi].year }}: {{ c }}"><span class="sr-only">{{ c }}</span>{% if c > 0 %}<i style="--d:{{ data.dots[c] }}" aria-hidden="true"></i>{% endif %}</td>{%- endfor -%}<td class="c-stayers__total">{{ a.years }}</td></tr>
+{%- endfor -%}
+</tbody>
+</table>

@@ -1,0 +1,17 @@
+{%- comment -%} One drawn sleeve per year. Each groove is one song from the album on that year's list. {%- endcomment -%}
+<ol class="c-albums">
+{%- for a in site.data.music_years.albums -%}
+<li class="c-albums__item">
+{%- if a.name -%}
+<svg class="c-albums__sleeve c-albums__sleeve--{{ a.kind }}" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="{{ a.songs }} songs"><rect class="c-albums__bg" width="100" height="100" fill="#374151"/><g fill="none" stroke="#ffffff" stroke-width="1">{%- for r in (1..a.songs) -%}<circle cx="50" cy="50" r="{{ r | times: 3 | plus: 6 }}"/>{%- endfor -%}</g><circle cx="50" cy="50" r="3" fill="#ffffff"/></svg>
+<p class="c-albums__name">{{ a.name }}</p>
+<p class="c-albums__meta">{{ a.artist }}</p>
+<p class="c-albums__meta">{{ a.year }}, {{ a.songs }} songs</p>
+{%- else -%}
+<div class="c-albums__sleeve c-albums__sleeve--empty"></div>
+<p class="c-albums__name">No album</p>
+<p class="c-albums__meta">{{ a.year }}, one song from each</p>
+{%- endif -%}
+</li>
+{%- endfor -%}
+</ol>

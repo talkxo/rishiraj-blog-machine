@@ -1,0 +1,98 @@
+{%- comment -%}
+Yearly timeline in eras. Eras and notes come from the post's `eras` front matter,
+numbers and tick paths from _data/music_years.json. One tick = one song.
+{%- endcomment -%}
+{%- assign data = site.data.music_years -%}
+<div class="c-music" data-songs="{{ '/assets/data/music-years.json' | prepend: site.baseurl }}" data-max="{{ data.max }}">
+<div class="c-music__key">
+<span><i class="c-music__swatch c-music__swatch--rock"></i>Rock</span>
+<span><i class="c-music__swatch c-music__swatch--indian"></i>Indian music</span>
+<span><i class="c-music__swatch"></i>Everything else</span>
+<span><i class="c-music__swatch c-music__swatch--tall"></i>Tall: top artist that year</span>
+</div>
+{%- for era in page.eras -%}
+<section class="c-music__era">
+<h3 id="{{ era.name | slugify }}">{{ era.name }}</h3>
+<p class="c-music__range">{{ era.from }}{% if era.to != era.from %} to {{ era.to }}{% endif %}</p>
+<p>{{ era.text }}</p>
+<ol class="c-music__years">
+{%- for y in data.years -%}
+{%- if y.year < era.from or y.year > era.to -%}{%- continue -%}{%- endif -%}
+{%- assign item = era.years | where: "year", y.year | first -%}
+{%- assign unit = "songs" -%}{%- if y.source contains "+" -%}{%- assign unit = "entries" -%}{%- endif -%}
+<li class="c-music__year{% if y.indian > y.rock %} c-music__year--indian{% endif %}">
+<div class="c-music__head">
+<span class="c-music__date">{{ y.year }}</span>
+<span class="c-music__share">{{ y.rock }}% rock, {{ y.indian }}% Indian</span>
+</div>
+<p class="c-music__artist"><strong>{{ y.top | join: " + " }}</strong> <span>{{ y.top_count }} {{ unit }}{% if y.top.size > 1 %} each{% endif %}</span></p>
+<div class="c-music__strip" tabindex="0" role="group" aria-roledescription="song strip" data-year="{{ y.year }}" data-count="{{ y.entries }}" aria-label="{{ y.year }}: {{ y.entries }} {{ unit }}, {{ y.rock }}% rock, {{ y.indian }}% Indian. Use the left and right arrow keys to read each song.">
+<svg viewBox="0 0 {{ data.max }} 40" width="100%" height="40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="c-music__other" fill="#c9ced6" d="{{ y.other_path }}"/><path class="c-music__rock" fill="#374151" d="{{ y.rock_path }}"/><path class="c-music__indian" fill="#00A36C" d="{{ y.indian_path }}"/></svg>
+</div>
+{% if y.also.size > 0 %}<p class="c-music__also">Also {% for a in y.also %}<span>{{ a.name }} <small>{{ a.count }}</small></span>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+<p class="c-music__note">{{ item.note }}</p>
+</li>
+{%- endfor -%}
+</ol>
+</section>
+{%- endfor -%}
+<div class="c-music__tip" role="status" aria-live="polite" hidden></div>
+</div>
+<script>
+(function() {
+  var root = document.querySelector('.c-music');
+  var tip = root.querySelector('.c-music__tip');
+  var max = +root.dataset.max, songs, loading, active;
+
+  // The song list is only fetched once someone touches a strip.
+  function load() {
+    loading = loading || fetch(root.dataset.songs)
+      .then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(d) { songs = d; if (active) show(active.strip, active.i); })
+      .catch(function() { loading = null; });
+  }
+
+  function hide() { active = null; tip.hidden = true; }
+
+  function show(strip, i) {
+    active = { strip: strip, i: i };
+    if (!songs) { load(); return; }
+    var s = songs[strip.dataset.year][i];
+    tip.textContent = '';
+    var name = document.createElement('strong');
+    name.textContent = s[0];
+    tip.append(name, ' ' + s[1]);
+    tip.hidden = false;
+    var box = root.getBoundingClientRect(), r = strip.getBoundingClientRect();
+    var x = r.left - box.left + (i + 0.3) / max * r.width;
+    tip.style.left = Math.max(0, Math.min(x - tip.offsetWidth / 2, box.width - tip.offsetWidth)) + 'px';
+    tip.style.top = (r.top - box.top - tip.offsetHeight - 6) + 'px';
+  }
+
+  // Touch has no hover-out, so a tap anywhere else closes the label.
+  document.addEventListener('pointerdown', function(e) {
+    if (!e.target.closest('.c-music__strip')) hide();
+  });
+
+  root.querySelectorAll('.c-music__strip').forEach(function(strip) {
+    var count = +strip.dataset.count;
+    function point(e) {
+      var r = strip.getBoundingClientRect();
+      var i = Math.floor((e.clientX - r.left) / r.width * max);
+      if (i < 0 || i >= count) hide(); else show(strip, i);
+    }
+    strip.addEventListener('pointermove', point);
+    strip.addEventListener('pointerdown', point);
+    strip.addEventListener('pointerleave', function(e) { if (e.pointerType === 'mouse') hide(); });
+    strip.addEventListener('blur', hide);
+    strip.addEventListener('keydown', function(e) {
+      var step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (e.key === 'Escape') return hide();
+      if (!step) return;
+      e.preventDefault();
+      var i = active && active.strip === strip ? active.i + step : 0;
+      show(strip, Math.max(0, Math.min(count - 1, i)));
+    });
+  });
+})();
+</script>
